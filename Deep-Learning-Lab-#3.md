@@ -8,3 +8,5 @@
 
 ## ![Task1_Scalar graphs](https://github.com/mahmood247/DeepLearning/blob/master/DeepLearning_lab%233/task1_lab3_scalar.PNG)
 
+## [Task2_Source Code](https://github.com/mahmood247/DeepLearning/blob/master/DeepLearning_lab%233/task2_lab3.py)
+
